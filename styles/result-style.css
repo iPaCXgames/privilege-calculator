@@ -1,0 +1,67 @@
+#result-main h1{
+    color: white;
+    font-size: 250%;
+}
+#result-main p{
+    color: white;
+    font-size: 200%;
+}
+.result-center{
+    text-align: center;
+    width: 100%;
+    height: 50%;
+    box-sizing: border-box;
+}
+.result-side{
+    margin: 0;
+    padding-top: 50px;
+    width: 50%;
+    height: 40%;
+    box-sizing: border-box;
+    float: left;
+}
+#result-side-left{
+    padding-left: 50px;
+    text-align: left;
+}
+#result-side-right{
+    padding-right: 50px;
+    text-align: right;
+}
+
+
+#result-meter{
+    width: 80%;
+    height: 120px;
+    background-color: red;
+    background-image: url("../images/red-blue-gradient.png");
+    background-size: 101% 100%;
+    background-repeat: no-repeat;
+    display: inline-block;
+    margin-bottom: 5px;
+}
+#meter-hand{
+    display: inline-block;
+    height: 100%;
+    width: 10px;
+    background-color: white;
+    position: relative;
+}
+.meter-val{
+    margin-top: 10px;
+    display: inline;
+    width: 33.33%;
+    float: left;
+}
+#meter-min p{
+    position: relative;
+    right: 5vw;
+}
+#meter-mid p{
+    position: relative;
+    right: 0;
+}
+#meter-max p{
+    position: relative;
+    right: -5vw;
+}

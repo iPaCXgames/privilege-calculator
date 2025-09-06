@@ -1,0 +1,110 @@
+@font-face {
+    font-family: "jersey";
+    src: url("../fonts/Jersey25-Regular.ttf");
+}
+:root{
+    --body-color: rgb(13, 13, 13);
+    --neutral-color: gainsboro;
+    --accent-color: rgb(202, 0, 0);
+
+    --accent-gradient: linear-gradient(to bottom right, var(--accent-color), rgb(139, 0, 0));
+    --neutral-gradient: linear-gradient(to bottom right, var(--neutral-color), rgb(152, 152, 152));
+}
+html{
+    scroll-behavior: smooth;
+}
+*{
+    margin: 0;
+}
+body{
+    overflow-x: hidden;
+}
+h1, p{
+    margin: 15px;
+    color: black;
+    font-size: 140%;
+    font-family: "jersey";
+}
+h1{
+    font-size: 240%;
+    letter-spacing: 2px;
+}
+br{
+    user-select: none;
+}
+select, option, input{
+    color: white;
+    background-color: black;
+    accent-color: black;
+    font-size: 90%;
+    font-family: "jersey";
+}
+input[type='number']{
+    width: 50px;
+}
+input[type='checkbox'], input[type='radio']{
+    width: 15px;
+    height: 15px;
+}
+table{
+    margin: 10px 0 0 10px;
+}
+table *, tr *, th *, td *{
+    margin: 0;
+}
+input{
+    margin: 2px;
+}
+body{
+    background-color: var(--body-color);
+}
+label{
+    z-index: 1;
+    font-family: "jersey";
+    color: black;
+}
+.section-label{
+    margin: 20px;
+    color: black;
+    font-size: 220%;
+    font-family: "jersey";
+}
+@media(max-width: 1000px)
+{
+    nav{
+        font-size: 70% !important;
+        white-space: wrap !important;
+    }
+
+    #calc-main{
+        height: 1200px !important;
+    }
+    #calc-main aside{
+        clear: both !important;
+        width: 95% !important;
+        height: auto !important;
+    }
+    #exclamation-block{
+        display: none !important;
+    }
+    #calculate-block{
+        width: 100% !important;
+        margin-bottom: 50px !important;
+    }
+
+    #result-main{
+        margin-top: 0 !important;
+    }
+    .result-center{
+        height: auto !important;
+        padding-bottom: 0 !important;
+    }
+    .result-side{
+        height: auto !important;
+        padding: 0 !important;
+        font-size: 1.75vw !important;
+    }
+    #edition{
+        padding: 20px 0 20px 0 !important;
+    }
+}

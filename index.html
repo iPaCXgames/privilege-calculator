@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Calculator Version 1.2 -->
+     
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privilege Calculator</title>
+
+    <link rel="stylesheet" href="styles/base-style.css">
+    <link rel="stylesheet" href="styles/main-style.css">
+    <link rel="stylesheet" href="styles/result-style.css">
+    <link rel="stylesheet" href="styles/checkmark-style.css">
+    <link rel="stylesheet" href="styles/radio-style.css">
+</head>
+<body>
+    <form action="" name="form">
+        <nav>
+            <h1>Totally-Not-Very-Scuffed-Extremely-Accurate-Privelege-Calculator</h1>
+        </nav>
+
+        <main id="calc-main">
+            <aside id="identity-block">
+
+                <label for="identity-block" class="section-label">Identity</label>
+
+                <p>Age: <input type="number" name="age" value="18"></p>
+
+                <p>Race:
+                <select name="race">
+                    <option value="white">White</option>
+                    <option value="black">Black</option>
+                    <option value="asian">Asian</option>
+                    <option value="hispanic">Hispanic</option>
+                    <option value="mixed">Mixed</option>
+                </select>
+                </p>
+
+                <p>Gender: 
+                    <label class="radio-container">
+                        <input type="radio" name="genderPrefix" value="cis" checked>
+                        
+                        <span class="radio-background"></span>
+                        <span class="radio-checked"></span>
+                        
+                        Cis
+                    </label>
+
+                    <label class="radio-container">
+                        <input type="radio" name="genderPrefix" value="trans">
+                        
+                        <span class="radio-background"></span>
+                        <span class="radio-checked"></span>
+                        
+                        Trans
+                    </label>
+
+                    
+                    
+
+                    <select name="gender">
+                        <option value="man">Man</option>
+                        <option value="woman">Woman</option>
+                        <option value="non-binary">Non-Binary</option>
+                    </select>
+                </p>
+
+                <p>Pronouns:
+                    <select name="pronouns">
+                        <option value="hhss">He/Him or She/Her</option>
+                        <option value="htst">He/They or She/They</option>
+                        <option value="tt">They/Them</option>
+                        <option value="other">Other</option>
+                    </select>
+                </p>
+
+                <p>Sexuality:
+                    <select name="sexuality">
+                        <option value="straight">Straight</option>
+                        <option value="gay">Gay/Lesbian</option>
+                        <option value="bisexual">Bisexual</option>
+                        <option value="pansexual">Pansexual</option>
+                        <option value="asexual">Asexual</option>
+                    </select>
+                </p>
+
+                <p>Religion:
+                    <select name="religion">
+                        <option value="atheist">Atheist</option>
+                        <option value="agnostic">Agnostic</option>
+                        <option value="christian">Christian</option>
+                        <option value="jewish">Jewish</option>
+                        <option value="muslim">Muslim</option>
+                        <option value="hindu">Hindu</option>
+                        <option value="buddhist">Buddhist</option>
+                    </select>
+                </p>
+
+                <p>Political Views:
+                    <select name="political">
+                        <option value="l">Left</option>
+                        <option value="cl">Center-Left</option>
+                        <option value="c" selected>Center</option>
+                        <option value="cr">Center-Right</option>
+                        <option value="r">Right</option>
+                    </select>
+                </p>
+
+                <p>Nationality:
+                    <select name="nationality">
+                        <option value="west-europe">West Europe</option>
+                        <option value="east-europe">East Europe</option>
+                        <option value="north-america">North America</option>
+                        <option value="south-america">South America</option>
+                        <option value="africa">Africa</option>
+                        <option value="asia">Asia</option>
+                        <option value="australia">Australia</option>
+                    </select>
+                </p>
+
+            </aside>
+
+            <aside id="physique-block">
+
+                <label for="physique-block" class="section-label">Physique</label>
+
+                <table>
+                    <tr>
+                        <td><p>Enter height: </p></td>
+                        <td><p><input type="number" name="height" value="180">&nbsp;cm</p></td>
+                    </tr>
+                    <tr>
+                        <td><p>Enter weight: </p></td>
+                        <td><p><input type="number" name="weight" value="65">&nbsp;kg</p></td>
+                    </tr>
+                </table>
+
+                <p>Your BMI: <span id="bmi-score"></span></p>
+            </aside>
+
+            <aside id="extra-block">
+
+                <label for="extra-block" class="section-label">Extra</label>
+
+                <p id="extra-questions">Extra Questions: <br>
+
+                    <label class="checkbox-container">
+                        <input type="checkbox" name="isCommunist"> 
+
+                        <span class="checkbox-background"></span>
+                        <span class="checkbox-checked"></span>
+
+                        I live in a communist country<br>
+                    </label>
+
+                    <label class="checkbox-container">
+                        <input type="checkbox" name="isGinger"> 
+                        
+                        <span class="checkbox-background"></span>
+                        <span class="checkbox-checked"></span>
+                        
+                        I am ginger<br>
+                    </label>
+
+                    <label class="checkbox-container">
+                        <input type="checkbox" name="smallPenis"> 
+                        
+                        <span class="checkbox-background"></span>
+                        <span class="checkbox-checked"></span>
+                        
+                        My penis is below 13cm (5.1in)<br>
+                    </label>
+
+                    <label class="checkbox-container">
+                        <input type="checkbox" name="isMenopause" disabled> 
+                        
+                        <span class="checkbox-background"></span>
+                        <span class="checkbox-checked"></span>
+                        
+                        I am on menopause<br>
+                    </label>
+
+                    <label class="checkbox-container">
+                        <input type="checkbox" name="isIntersex"> 
+                        
+                        <span class="checkbox-background"></span>
+                        <span class="checkbox-checked"></span>
+                        
+                        I am intersex<br>
+                    </label>
+
+                    <label class="checkbox-container">
+                        <input type="checkbox" name="isMental"> 
+                        
+                        <span class="checkbox-background"></span>
+                        <span class="checkbox-checked"></span>
+                        
+                        I have mental illnesses or depression<br>
+                    </label>
+
+                    <label class="checkbox-container">
+                        <input type="checkbox" name="isDisabled"> 
+                        
+                        <span class="checkbox-background"></span>
+                        <span class="checkbox-checked"></span>
+                        
+                        I am physically disabled<br>
+                    </label>
+
+                    <label class="checkbox-container">
+                        <input type="checkbox" name="isDumb"> 
+                        
+                        <span class="checkbox-background"></span>
+                        <span class="checkbox-checked"></span>
+                        
+                        My IQ is below 85<br>
+                    </label>
+
+                </p>
+
+                <p>Are you an LGBTQ+ ally?<br>
+
+                <label class="radio-container">
+                    <input type="radio" name="ally" value="yes">
+                    
+                    <span class="radio-background"></span>
+                    <span class="radio-checked"></span>
+                    
+                    Yes
+                </label>
+
+                <label class="radio-container">
+                    <input type="radio" name="ally" value="no">
+                    
+                    <span class="radio-background"></span>
+                    <span class="radio-checked"></span>
+                    
+                    No
+                </label>
+
+                
+                
+                </p>
+
+            </aside>
+
+            <aside id="footer-block">
+                <section id="calculate-block">
+                    <input type="button" name="submit" id="calculate-button" value="Calculate Privelege!">
+                </section>
+
+                <section id="exclamation-block">
+                    <label>
+                        &lt;&lt;&lt;&lt;&lt; GET YOUR PRIVILEGE SCORE WITH ONLY 1 CLICK OF A BUTTON!!!
+                    </label>
+                </section>
+            </aside>
+
+        </main>
+    </form>
+
+    <main id="result-main">
+
+        <aside class="result-center">
+            <h1>The result are in! You have <span id="result-output">-12.75</span> PP (Privilege Points)</h1>
+            <br>
+
+            <div id="meter-min" class="meter-val"><p>-10 PP</p></div>
+            <div id="meter-mid" class="meter-val"><p>0 PP</p></div>
+            <div id="meter-max" class="meter-val"><p>10 PP</p></div>
+
+            <div id="result-meter">
+                <div id="meter-hand"></div>
+            </div>
+
+            <br><br>
+            <h1>Famous people's scores:</h1>
+        </aside>
+
+        <aside class="result-side" id="result-side-left">
+            <p>
+                Marthin L. King Jr.: 4.51 PP <br>
+                Kamala Harris: 4.29 PP <br>
+                Rosa Parks: 1.65 PP <br>
+                Alan Turing: 0.55 PP <br>
+                Elliot Page: -2.75 PP <br>
+            </p>
+        </aside>
+
+        <aside class="result-side" id="result-side-right">
+            <p>
+                Karol Nawrocki: 9.78 PP <br>
+                Andrew Tate: 9.43 PP <br>
+                Donald Trump: 8.68 PP <br>
+                Elon Musk: 7.80 PP <br>
+                Adolf Hitler: 7.80 PP <br>
+            </p>
+        </aside>
+
+        <footer>
+            <p id="edition">*Privilege Calculation 1st Edition</p>
+        </footer>
+    </main>
+
+    <script src="calc.js"></script>
+</body>
+</html>

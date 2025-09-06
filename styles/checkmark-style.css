@@ -1,0 +1,44 @@
+.checkbox-container input{
+    opacity: 0;
+}
+.checkbox-container{
+    position: relative;
+}
+.checkbox-background{
+    width: 20px;
+    height: 20px;
+    border: 2.5px solid black;
+    box-sizing: border-box;
+    background-color: white;
+    position: absolute;
+    left: 0;
+    transform: scale(90%);
+    z-index: 1;
+}
+.checkbox-checked{
+    width: 20px;
+    height: 20px;
+    box-sizing: border-box;
+    background-color: black;
+    position: absolute;
+    left: 0;
+    transform: scale(90%);
+    z-index: 2;
+    visibility: hidden;
+}
+.checkbox-container input:disabled ~ .checkbox-background,
+.checkbox-container input:disabled ~ .checkbox-checked
+{
+    opacity: .5;
+    transform: scale(75%);
+}
+.checkbox-container input:active ~ .checkbox-background{
+    background-color: var(--neutral-color);
+}
+.checkbox-container input:checked ~ .checkbox-checked{
+    visibility: visible;
+    transform: scale(95%);
+}
+.checkbox-container input:checked ~ .checkbox-background{
+    transform: scale(95%);
+}
